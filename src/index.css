@@ -1,0 +1,60 @@
+@import '@fontsource/ibm-plex-sans/300.css';
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-sans/700.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+
+  --color-bg: #161616;
+  --color-surface: #262626;
+  --color-field: #393939;
+  --color-border: #393939;
+  --color-text: #f4f4f4;
+  --color-muted: #c6c6c6;
+  --color-muted-2: #a8a8a8;
+  --color-link: #78a9ff;
+  --color-primary: #0f62fe;
+  --color-primary-hover: #0353e9;
+  --color-secondary: #6f6f6f;
+  --color-star: #f1c21b;
+  --color-danger: #da1e28;
+  --color-success: #24a148;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  h1 {
+    font-size: 24px;
+    font-weight: 300;
+  }
+
+  a {
+    color: var(--color-link);
+    text-decoration: underline;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
