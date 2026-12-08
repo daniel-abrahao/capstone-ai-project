@@ -35,6 +35,12 @@ Source material: [`reqs.txt`](reqs.txt) and the five mockups in this folder:
 - State: React Context + `useReducer`
 - Tests (recommended): Vitest + React Testing Library
 
+### 1.4 Commit guidelines
+- **Format:** Semantic / Conventional Commits (`feat:`, `fix:`, `refactor:`, `test:`, `chore:`, `docs:`, `style:`).
+- **Structure:** Title only — **no description or commit body** (e.g., `feat(catalog): add filter bar controls`).
+- **Granularity & Quality:** Commits must be small, cohesive, and make logical sense on their own.
+- **Cadence:** Commit at each individual step/task of every phase as it is implemented (do not batch an entire phase into one commit).
+
 ---
 
 ## 2. What the mockups show (consolidated)
@@ -170,7 +176,7 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - All five mockup screens reproduced faithfully (layout, text, colours) with mocked data; `reqs.txt` features not in the mockups (order history, recommendations, gift points, brand/publisher browsing) are present.
 - TypeScript only, no `any`, compliant with the project's `tsconfig`.
 - `npm run lint` and `npm run build` finish with no errors or warnings.
-- Every item in §6 is checked.
+- Every item in §6 is checked and committed following the semantic commit guidelines (§1.4).
 
 ## 5. Milestones
 1. **M1 – Foundation:** Phases 0–2
