@@ -1,0 +1,44 @@
+Create an online store where a customer can browse, select and purchase books. The following are the customer journeys:
+
+## Characteristics of the e-bookstore platform
+- Landing page with the availability of books
+- Selection of books
+- Buy the books and commit a payment
+
+## The Catalogue Page
+Features:
+- Select the Category of products
+- Access Product catalogue for each category
+- Browse the brands
+- Select the product
+- Related products appear for selection
+- User Browses Order History with Buy In Again feature
+
+## Shopping Cart
+Features:
+- Add the product(s) to basket
+- Recommends items based on Order History
+
+## Payment & Purchase
+Features:
+- Select the address for delivery
+- Initiate payment with the right option
+- Redeem gift points
+
+## Payment Screen
+Features:
+- Initiate payment with the right option
+- Complete the payment
+
+
+## Payment & Purchase
+Features:
+- Confirmation on purchase
+- The message should bring up the purchase completion
+
+
+React and next.js should be used.
+The lenguage is typescript.
+For CSS, tailwind.
+The layout would be dark and follow the suggestions in the images.
+Back-end will be mocked with hardcoded data in the first iteration.
