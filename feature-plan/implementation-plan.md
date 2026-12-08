@@ -187,7 +187,7 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 0.4 Install `react-router`; set up router + route table (§3.1) in `App.tsx`
 - [x] 0.5 Create the folder structure from §3.5
 - [x] 0.6 Update `index.html` (title "Book Worm", `lang="en"`, favicon) and `README.md` (run/build/lint)
-- [ ] 0.7 (Optional) Add Vitest + React Testing Library and a `test` script
+- [x] 0.7 (Optional) Add Vitest + React Testing Library and a `test` script
 
 ### Phase 1 – Domain, mock data and services
 - [ ] 1.1 Define types in `src/types/`
