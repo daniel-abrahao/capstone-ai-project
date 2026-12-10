@@ -196,12 +196,12 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 0.7 (Optional) Add Vitest + React Testing Library and a `test` script
 
 ### Phase 1 – Domain, mock data and services
-- [ ] 1.1 Define types in `src/types/`
-- [ ] 1.2 Mock data: the 20 sidebar categories, ≥ 9 mockup books (+ extra books so related/recommended/filters have content), authors with bio, reviews, one saved address, seeded order history, gift-point balance, coupon `BOOK100`
-- [ ] 1.3 `catalogService`: list with filters (category, search, language, format, price range, publisher, author), sort (Relevance, Price asc/desc, Newest, Rating), get by id, related books, sections
-- [ ] 1.4 `orderService`: list history, create order; recommendation helper based on order history
-- [ ] 1.5 Utils: `formatCurrency` (₹), `calculateTotals` (subtotal, tax, delivery, coupon, gift points), `deliveryDate`, form validators
-- [ ] 1.6 Unit tests for filters/sort, related, recommendations, totals and validators
+- [x] 1.1 Define types in `src/types/`
+- [x] 1.2 Mock data: the 20 sidebar categories, ≥ 9 mockup books (+ extra books so related/recommended/filters have content), authors with bio, reviews, one saved address, seeded order history, gift-point balance, coupon `BOOK100`
+- [x] 1.3 `catalogService`: list with filters (category, search, language, format, price range, publisher, author), sort (Relevance, Price asc/desc, Newest, Rating), get by id, related books, sections
+- [x] 1.4 `orderService`: list history, create order; recommendation helper based on order history
+- [x] 1.5 Utils: `formatCurrency` (₹), `calculateTotals` (subtotal, tax, delivery, coupon, gift points), `deliveryDate`, form validators
+- [x] 1.6 Unit tests for filters/sort, related, recommendations, totals and validators
 
 ### Phase 2 – State management
 - [ ] 2.1 `CartContext` (add, remove, update quantity, clear, count) + `localStorage`
