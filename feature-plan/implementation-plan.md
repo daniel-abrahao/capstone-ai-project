@@ -241,12 +241,12 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 6.6 Empty cart state with link to the catalogue
 
 ### Phase 7 – Payment screen (`/payment`)
-- [ ] 7.1 Modal over illustrated background: header "Complete Payment" + "Payable Amount: ₹{total}"
-- [ ] 7.2 `PaymentMethodTabs` (Credit Card, Debit card, UPI, Wallet) with active blue bar
-- [ ] 7.3 `CardForm` (Card Number auto-formatted, Name on Card, CVV, Date of Expiry `MM/YYYY`) with validation; `UpiForm`; `WalletForm`
-- [ ] 7.4 **Pay Now**: loading state, mock success and mock failure path
-- [ ] 7.5 On success: create order, deduct gift points, clear cart, navigate to `/order-success/:orderId`
-- [ ] 7.6 Guard: redirect to `/cart` when cart empty or address not validated
+- [x] 7.1 Modal over illustrated background: header "Complete Payment" + "Payable Amount: ₹{total}"
+- [x] 7.2 `PaymentMethodTabs` (Credit Card, Debit card, UPI, Wallet) with active blue bar
+- [x] 7.3 `CardForm` (Card Number auto-formatted, Name on Card, CVV, Date of Expiry `MM/YYYY`) with validation; `UpiForm`; `WalletForm`
+- [x] 7.4 **Pay Now**: loading state, mock success and mock failure path
+- [x] 7.5 On success: create order, deduct gift points, clear cart, navigate to `/order-success/:orderId`
+- [x] 7.6 Guard: redirect to `/cart` when cart empty or address not validated
 
 ### Phase 8 – Purchase confirmation (`/order-success/:orderId`)
 - [ ] 8.1 Modal with green check, "Your purchase of the following reads is successful" (`role="status"`)
