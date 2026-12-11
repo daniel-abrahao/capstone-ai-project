@@ -249,10 +249,10 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 7.6 Guard: redirect to `/cart` when cart empty or address not validated
 
 ### Phase 8 – Purchase confirmation (`/order-success/:orderId`)
-- [ ] 8.1 Modal with green check, "Your purchase of the following reads is successful" (`role="status"`)
-- [ ] 8.2 Purchased books in a two-column card grid
-- [ ] 8.3 **Continue your Shopping** button → `/`
-- [ ] 8.4 Guard for unknown/missing order id
+- [x] 8.1 Modal with green check, "Your purchase of the following reads is successful" (`role="status"`)
+- [x] 8.2 Purchased books in a two-column card grid
+- [x] 8.3 **Continue your Shopping** button → `/`
+- [x] 8.4 Guard for unknown/missing order id
 
 ### Phase 9 – Order history (`/orders`)
 - [ ] 9.1 List of past orders (seeded + newly created) with items and totals
