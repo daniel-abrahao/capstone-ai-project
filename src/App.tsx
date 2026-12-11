@@ -1,4 +1,8 @@
 import { BrowserRouter, Route, Routes } from 'react-router'
+import { CartProvider } from './context/CartContext.tsx'
+import { CheckoutProvider } from './context/CheckoutContext.tsx'
+import { OrderProvider } from './context/OrderContext.tsx'
+import { WishlistProvider } from './context/WishlistContext.tsx'
 import CartPage from './pages/CartPage.tsx'
 import CatalogPage from './pages/CatalogPage.tsx'
 import NotFoundPage from './pages/NotFoundPage.tsx'
@@ -10,19 +14,27 @@ import ProductPage from './pages/ProductPage.tsx'
 
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<CatalogPage />} />
-        <Route path="/product/:id" element={<ProductPage />} />
-        <Route path="/cart" element={<CartPage />} />
-        <Route path="/payment" element={<PaymentPage />} />
-        <Route path="/order-success/:orderId" element={<OrderSuccessPage />} />
-        <Route path="/orders" element={<OrdersPage />} />
-        <Route path="/wishlist" element={<PlaceholderPage />} />
-        <Route path="/writers" element={<PlaceholderPage />} />
-        <Route path="*" element={<NotFoundPage />} />
-      </Routes>
-    </BrowserRouter>
+    <OrderProvider>
+      <CartProvider>
+        <WishlistProvider>
+          <CheckoutProvider>
+            <BrowserRouter>
+              <Routes>
+                <Route path="/" element={<CatalogPage />} />
+                <Route path="/product/:id" element={<ProductPage />} />
+                <Route path="/cart" element={<CartPage />} />
+                <Route path="/payment" element={<PaymentPage />} />
+                <Route path="/order-success/:orderId" element={<OrderSuccessPage />} />
+                <Route path="/orders" element={<OrdersPage />} />
+                <Route path="/wishlist" element={<PlaceholderPage />} />
+                <Route path="/writers" element={<PlaceholderPage />} />
+                <Route path="*" element={<NotFoundPage />} />
+              </Routes>
+            </BrowserRouter>
+          </CheckoutProvider>
+        </WishlistProvider>
+      </CartProvider>
+    </OrderProvider>
   )
 }
 
