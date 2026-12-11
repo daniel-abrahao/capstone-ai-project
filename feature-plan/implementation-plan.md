@@ -210,11 +210,11 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 2.4 Wrap the app with providers; expose typed hooks (`useCart`, `useOrders`, `useWishlist`, `useCheckout`)
 
 ### Phase 3 – Shared layout and UI components
-- [ ] 3.1 `AppHeader` (logo, nav links, cart icon + badge, user icon) and `Layout`
-- [ ] 3.2 `Breadcrumb`
-- [ ] 3.3 UI primitives: `Button` (primary/secondary, label left + icon right), `Field`/`Select` (labelled, filled, bottom border), `QuantityStepper`, `StarRating` (display + input), `BookCover`, link styles
-- [ ] 3.4 `ModalLayout` with illustrated background (inline SVG books/shapes) + centered card
-- [ ] 3.5 `PlaceholderPage` (wishlist/writers) and `NotFoundPage`
+- [x] 3.1 `AppHeader` (logo, nav links, cart icon + badge, user icon) and `Layout`
+- [x] 3.2 `Breadcrumb`
+- [x] 3.3 UI primitives: `Button` (primary/secondary, label left + icon right), `Field`/`Select` (labelled, filled, bottom border), `QuantityStepper`, `StarRating` (display + input), `BookCover`, link styles
+- [x] 3.4 `ModalLayout` with illustrated background (inline SVG books/shapes) + centered card
+- [x] 3.5 `PlaceholderPage` (wishlist/writers) and `NotFoundPage`
 
 ### Phase 4 – Catalogue page (`/`)
 - [ ] 4.1 `CategorySidebar` (20 categories, active state, synced with `?category=`)
