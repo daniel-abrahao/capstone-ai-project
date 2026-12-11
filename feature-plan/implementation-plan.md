@@ -233,12 +233,12 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 5.6 Unknown id → not-found state
 
 ### Phase 6 – Shopping Cart page (`/cart`)
-- [ ] 6.1 `CartItemCard` with `QuantityStepper` (min 1) and a remove control
-- [ ] 6.2 `AddressForm` (all fields, "Use Saved Address" prefill, validation with accessible messages)
-- [ ] 6.3 `GrandTotal` card (Price (n items), Tax, Delivery Charges, coupon + Apply, **gift points redemption**, Discount, Total Amount, decorative illustration)
-- [ ] 6.4 **Pay Now** → validate address → navigate to `/payment`
-- [ ] 6.5 `RecommendedBooks` based on order history (add-to-cart inline)
-- [ ] 6.6 Empty cart state with link to the catalogue
+- [x] 6.1 `CartItemCard` with `QuantityStepper` (min 1) and a remove control
+- [x] 6.2 `AddressForm` (all fields, "Use Saved Address" prefill, validation with accessible messages)
+- [x] 6.3 `GrandTotal` card (Price (n items), Tax, Delivery Charges, coupon + Apply, **gift points redemption**, Discount, Total Amount, decorative illustration)
+- [x] 6.4 **Pay Now** → validate address → navigate to `/payment`
+- [x] 6.5 `RecommendedBooks` based on order history (add-to-cart inline)
+- [x] 6.6 Empty cart state with link to the catalogue
 
 ### Phase 7 – Payment screen (`/payment`)
 - [ ] 7.1 Modal over illustrated background: header "Complete Payment" + "Payable Amount: ₹{total}"
