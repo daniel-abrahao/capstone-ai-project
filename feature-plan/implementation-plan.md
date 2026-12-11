@@ -204,10 +204,10 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 1.6 Unit tests for filters/sort, related, recommendations, totals and validators
 
 ### Phase 2 – State management
-- [ ] 2.1 `CartContext` (add, remove, update quantity, clear, count) + `localStorage`
-- [ ] 2.2 `OrderContext` (history, add order, gift points balance) + `localStorage`
-- [ ] 2.3 `WishlistContext` and `CheckoutContext` (validated address, applied coupon, points to redeem, totals handed to payment)
-- [ ] 2.4 Wrap the app with providers; expose typed hooks (`useCart`, `useOrders`, `useWishlist`, `useCheckout`)
+- [x] 2.1 `CartContext` (add, remove, update quantity, clear, count) + `localStorage`
+- [x] 2.2 `OrderContext` (history, add order, gift points balance) + `localStorage`
+- [x] 2.3 `WishlistContext` and `CheckoutContext` (validated address, applied coupon, points to redeem, totals handed to payment)
+- [x] 2.4 Wrap the app with providers; expose typed hooks (`useCart`, `useOrders`, `useWishlist`, `useCheckout`)
 
 ### Phase 3 – Shared layout and UI components
 - [ ] 3.1 `AppHeader` (logo, nav links, cart icon + badge, user icon) and `Layout`
