@@ -1,5 +1,5 @@
 import { createContext } from 'react'
-import type { CartItem } from '../types'
+import type { CartItem, Order } from '../types'
 
 export type CartContextValue = {
   items: CartItem[]
@@ -11,3 +11,12 @@ export type CartContextValue = {
 }
 
 export const CartContext = createContext<CartContextValue | null>(null)
+
+export type OrderContextValue = {
+  orders: Order[]
+  giftPointsBalance: number
+  addOrder: (order: Order) => void
+  getOrderById: (id: string) => Order | undefined
+}
+
+export const OrderContext = createContext<OrderContextValue | null>(null)
