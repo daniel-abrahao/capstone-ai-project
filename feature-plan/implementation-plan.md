@@ -217,12 +217,12 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 3.5 `PlaceholderPage` (wishlist/writers) and `NotFoundPage`
 
 ### Phase 4 – Catalogue page (`/`)
-- [ ] 4.1 `CategorySidebar` (20 categories, active state, synced with `?category=`)
-- [ ] 4.2 `FilterBar` (search, Language, Format, Price Range, Sort by) synced with URL
-- [ ] 4.3 `BookCard` (cover, title, author link, description, format, category links, price, delivery date, add-to-cart) and `BookSection` 3-column responsive grid
-- [ ] 4.4 Sections **Recommended for You**, **Bestsellers this Month**, **New Launches**; filtered/category view as a single results grid
-- [ ] 4.5 Publisher/author/category link behaviour with an active-filter chip + clear
-- [ ] 4.6 Empty-results state
+- [x] 4.1 `CategorySidebar` (20 categories, active state, synced with `?category=`)
+- [x] 4.2 `FilterBar` (search, Language, Format, Price Range, Sort by) synced with URL
+- [x] 4.3 `BookCard` (cover, title, author link, description, format, category links, price, delivery date, add-to-cart) and `BookSection` 3-column responsive grid
+- [x] 4.4 Sections **Recommended for You**, **Bestsellers this Month**, **New Launches**; filtered/category view as a single results grid
+- [x] 4.5 Publisher/author/category link behaviour with an active-filter chip + clear
+- [x] 4.6 Empty-results state
 
 ### Phase 5 – Product page (`/product/:id`)
 - [ ] 5.1 Breadcrumb + two-column layout with **Related Reads** sidebar
