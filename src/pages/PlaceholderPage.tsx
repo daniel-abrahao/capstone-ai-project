@@ -3,11 +3,7 @@ import { Layout } from '../components/layout/Layout'
 
 export default function PlaceholderPage() {
   const { pathname } = useLocation()
-  const title = pathname.includes('wishlist')
-    ? 'My Wishlist'
-    : pathname.includes('writers')
-      ? 'My Writers'
-      : 'Coming soon'
+  const title = pathname.includes('writers') ? 'My Writers' : 'Coming soon'
 
   return (
     <Layout>

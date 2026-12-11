@@ -11,6 +11,7 @@ import OrdersPage from './pages/OrdersPage.tsx'
 import PaymentPage from './pages/PaymentPage.tsx'
 import PlaceholderPage from './pages/PlaceholderPage.tsx'
 import ProductPage from './pages/ProductPage.tsx'
+import WishlistPage from './pages/WishlistPage.tsx'
 
 function App() {
   return (
@@ -26,7 +27,7 @@ function App() {
                 <Route path="/payment" element={<PaymentPage />} />
                 <Route path="/order-success/:orderId" element={<OrderSuccessPage />} />
                 <Route path="/orders" element={<OrdersPage />} />
-                <Route path="/wishlist" element={<PlaceholderPage />} />
+                <Route path="/wishlist" element={<WishlistPage />} />
                 <Route path="/writers" element={<PlaceholderPage />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>
