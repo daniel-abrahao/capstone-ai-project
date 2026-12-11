@@ -225,12 +225,12 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 4.6 Empty-results state
 
 ### Phase 5 – Product page (`/product/:id`)
-- [ ] 5.1 Breadcrumb + two-column layout with **Related Reads** sidebar
-- [ ] 5.2 `ProductInfo`: front/back covers, details, publisher/category/author links, price, delivery, meta row (language, rating, copies sold)
-- [ ] 5.3 **Add to Cart** (updates badge, feedback) and **Add to Wishlist** (toggle)
-- [ ] 5.4 `AuthorBio` section
-- [ ] 5.5 Reviews: `ReviewForm` (0/100 counter, star input, Submit disabled until valid) and `ReviewList`
-- [ ] 5.6 Unknown id → not-found state
+- [x] 5.1 Breadcrumb + two-column layout with **Related Reads** sidebar
+- [x] 5.2 `ProductInfo`: front/back covers, details, publisher/category/author links, price, delivery, meta row (language, rating, copies sold)
+- [x] 5.3 **Add to Cart** (updates badge, feedback) and **Add to Wishlist** (toggle)
+- [x] 5.4 `AuthorBio` section
+- [x] 5.5 Reviews: `ReviewForm` (0/100 counter, star input, Submit disabled until valid) and `ReviewList`
+- [x] 5.6 Unknown id → not-found state
 
 ### Phase 6 – Shopping Cart page (`/cart`)
 - [ ] 6.1 `CartItemCard` with `QuantityStepper` (min 1) and a remove control
