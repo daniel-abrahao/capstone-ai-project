@@ -260,14 +260,14 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 9.3 Empty-state
 
 ### Phase 10 – Quality, accessibility and polish
-- [ ] 10.1 Visual comparison of each screen against its mockup (layout, spacing, colours, text)
-- [ ] 10.2 Responsive pass (grids collapse to 1–2 columns; sidebar becomes collapsible)
-- [ ] 10.3 Accessibility pass (landmarks, labels, keyboard navigation, focus rings, contrast, alt/`aria` on icons)
-- [ ] 10.4 Tests for cart flow, totals, coupon/gift points and checkout validation
-- [ ] 10.5 `npm run lint` clean (oxlint)
-- [ ] 10.6 `npm run build` passes (`tsc -b && vite build`)
-- [ ] 10.7 Manual walkthrough: browse → product → cart → address → Pay Now → payment → success → My Orders → Buy it again
-- [ ] 10.8 Update `README.md` with features, structure and how to run
+- [x] 10.1 Visual comparison of each screen against its mockup (layout, spacing, colours, text)
+- [x] 10.2 Responsive pass (grids collapse to 1–2 columns; sidebar becomes collapsible)
+- [x] 10.3 Accessibility pass (landmarks, labels, keyboard navigation, focus rings, contrast, alt/`aria` on icons)
+- [x] 10.4 Tests for cart flow, totals, coupon/gift points and checkout validation
+- [x] 10.5 `npm run lint` clean (oxlint)
+- [x] 10.6 `npm run build` passes (`tsc -b && vite build`)
+- [x] 10.7 Manual walkthrough: browse → product → cart → address → Pay Now → payment → success → My Orders → Buy it again
+- [x] 10.8 Update `README.md` with features, structure and how to run
 
 ---
 
