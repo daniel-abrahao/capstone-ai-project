@@ -255,9 +255,9 @@ type Order = { id; items: { bookId; quantity; unitPrice }[]; address; paymentMet
 - [x] 8.4 Guard for unknown/missing order id
 
 ### Phase 9 – Order history (`/orders`)
-- [ ] 9.1 List of past orders (seeded + newly created) with items and totals
-- [ ] 9.2 **Buy it again** (adds the items to the cart, updates badge)
-- [ ] 9.3 Empty-state
+- [x] 9.1 List of past orders (seeded + newly created) with items and totals
+- [x] 9.2 **Buy it again** (adds the items to the cart, updates badge)
+- [x] 9.3 Empty-state
 
 ### Phase 10 – Quality, accessibility and polish
 - [ ] 10.1 Visual comparison of each screen against its mockup (layout, spacing, colours, text)
